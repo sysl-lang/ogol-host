@@ -25,7 +25,7 @@ import sysl.posix.tty.{raw, cooked, tty_writer}
 var interp = ogol()
 var input = stdin()
 
-print("Ogol. Type a line, or 'bye' to leave.")
+println("Ogol. Type a line, or 'bye' to leave.")
 
 if raw()
     // `tty_writer` and not `stdout`, because what the editor echoes has to appear as it is typed
